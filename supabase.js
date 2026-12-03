@@ -21,7 +21,7 @@
 //    ATENÇÃO: NUNCA coloque aqui a chave "service_role" (ou "secret").
 //    Ela é secreta e dá acesso total ao banco. A chave pública pode
 //    ficar no navegador, a secreta NÃO.
-const SUPABASE_URL = "https://rjfhqhxglxeoyxpmsqsc.supabase.co";
+const SUPABASE_URL = "https://cwwnueuxydbqqdfekooh.supabase.co";
 const SUPABASE_CHAVE = "sb_publishable_l6laTAqzhu6c9vHI7BGO6Q_W5-HIBD_";
 
 
